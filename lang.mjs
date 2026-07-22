@@ -915,6 +915,14 @@ export const languageLibraryDefault = {
 			"pt": "Será listado nos modelos para você e seus alunos",
 			"tr": "Senin ve öğrencilerinin şablon listesine eklenecek"
 		},
+		"template-joinPlus": {
+			"description": "info > edit panel. Displayed to non-plus members",
+			"en": "<a href='/membership/' target='_blank'>Join Plus+</a> to save custom templates",
+			"es": "<a href='/membership/' target='_blank'>Suscríbete a Plus+</a> para guardar plantillas personalizadas",
+			"ja": "<a href='/membership/' target='_blank'>Plus+に参加</a>してカスタムテンプレートを保存",
+			"pt": "<a href='/membership/' target='_blank'>Aderir ao Plus+</a> para salvar modelos personalizados",
+			"tr": "Özel şablonlar kaydetmek için <a href='/membership/' target='_blank'>Plus+'a katıl</a>"
+		},
 		"createdOn": {
 			"description": "info > edit panel",
 			"en": "Created on",
