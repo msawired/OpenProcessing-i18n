@@ -595,6 +595,22 @@ export const languageLibraryDefault = {
 			"pt": "Previne lanços infinitos que podem congelar seu esboço.",
 			"tr": "Çizimini dondurabilecek döngüleri yakalar."
 		},
+		"controls": {
+			"description": "Code Options > sketch",
+			"en": "Controls",
+			"es": "Controles",
+			"ja": "コントロール",
+			"pt": "Controles",
+			"tr": "Kontroller"
+		},
+		"controlsDescription": {
+			"description": "Code Options > sketch. Shows the OPC control panel and lets viewers tweak variables.",
+			"en": "Shows the controls panel so viewers can adjust your sketch. Add controls in code with <code>OPC.speed = 10</code>.",
+			"es": "Muestra el panel de controles para que los visitantes ajusten tu boceto. Añade controles en el código con <code>OPC.speed = 10</code>.",
+			"ja": "コントロールパネルを表示して、閲覧者がスケッチを調整できるようにします。コードで <code>OPC.speed = 10</code> のように追加します。",
+			"pt": "Mostra o painel de controles para que os visitantes ajustem seu esboço. Adicione controles no código com <code>OPC.speed = 10</code>.",
+			"tr": "Kontrol panelini göstererek izleyicilerin çiziminizi ayarlamasını sağlar. Koda <code>OPC.speed = 10</code> ile kontrol ekleyin."
+		},
 		"libraries": {
 			"description": "Code Options > sketch",
 			"en": "Libraries",
@@ -666,6 +682,66 @@ export const languageLibraryDefault = {
 			"ja": "レイアウトを切り替える",
 			"pt": "Mudar Layout",
 			"tr": "Sayfa Düzeni"
+		},
+		"layout_default": {
+			"description": "Layout dropdown option: full-screen code / preview",
+			"en": "Default"
+		},
+		"layout_split": {
+			"description": "Layout dropdown option: side-by-side code and preview",
+			"en": "Split"
+		},
+		"layout_popup": {
+			"description": "Layout dropdown option: preview in a separate window",
+			"en": "Popup Window"
+		},
+		"layout_projection": {
+			"description": "Layout dropdown option: projection mapping",
+			"en": "Projection Mapping"
+		},
+		"projection": {
+			"description": "Projection mapping overlay title",
+			"en": "Projection Mapping"
+		},
+		"projInstructions": {
+			"description": "Projection: getting-started instructions shown in the controls panel",
+			"en": "Drag the sketch window onto your projector and make it fullscreen. Align the grid to your surface, then drag the four corners to fit."
+		},
+		"projTestPattern": {
+			"description": "Projection: calibration test pattern selector label",
+			"en": "Test Pattern"
+		},
+		"projPatternGrid": {
+			"description": "Projection test pattern option",
+			"en": "Grid"
+		},
+		"projPatternChecker": {
+			"description": "Projection test pattern option",
+			"en": "Checker"
+		},
+		"projPatternOff": {
+			"description": "Projection test pattern option: none",
+			"en": "Hide"
+		},
+		"projGridSize": {
+			"description": "Projection: grid cell size slider label (in px)",
+			"en": "Grid Size (px)"
+		},
+		"projHideCursor": {
+			"description": "Projection: hide cursor toggle",
+			"en": "Auto-hide Cursor & UI"
+		},
+		"projBlackout": {
+			"description": "Projection stage control: blackout",
+			"en": "Blackout"
+		},
+		"projBlackoutDescription": {
+			"description": "Projection: blackout toggle description",
+			"en": "Instantly hide the projected output (black) without stopping the sketch"
+		},
+		"projReset": {
+			"description": "Projection: reset calibration",
+			"en": "Reset"
 		},
 		"darkMode": {
 			"description": "code settings > editor",
@@ -1453,6 +1529,14 @@ export const languageLibraryDefault = {
 			"ja": "自己紹介はアカウント作成から7日後に追加できます",
 			"pt": "Você pode adicionar uma bio após 7 dias de inscrição",
 			"tr": "Biyografini hesap oluşturduktan 7 gün sonra ekleyebilirsin"
+		},
+		"bioPlaceholder": {
+			"description": "Placeholder for bio input for new users",
+			"en": "Enter a bio...",
+			"es": "Ingresa una biografía...",
+			"ja": "自己紹介を入力してください...",
+			"pt": "Insira uma bio...",
+			"tr": "Kendinden söz et..."
 		},
 		"location": {
 			"description": "Edit Profile > label",
