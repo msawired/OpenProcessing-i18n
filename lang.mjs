@@ -887,6 +887,14 @@ export const languageLibraryDefault = {
 			"pt": "Prévia das 20 versões mais recentes são resumidas.",
 			"tr": "Son 20 kayıttan öncekiler özetlenmiştir."
 		},
+		"viewAllVersions": {
+			"description": "code settings > versions. Link next to versionsSummarized that loads the full, unsummarized version history.",
+			"en": "View All",
+			"es": "Ver Todo",
+			"ja": "すべて表示",
+			"pt": "Ver Tudo",
+			"tr": "Tümünü Gör"
+		},
 		"plusPromo": {
 			"description": "code settings > promo. Displayed at the bottom if user is not a Plus+ member",
 			"en": "{0} for private sketches, version history, 1GB space, custom embeds, and more!",
