@@ -395,6 +395,22 @@ export const languageLibraryDefault = {
 			"pt": "Editor",
 			"tr": "Editör"
 		},
+		"reference": {
+			"description": "Sketch tools > reference tool",
+			"en": "Reference",
+			"es": "Referencia",
+			"ja": "リファレンス",
+			"pt": "Referência",
+			"tr": "Referans"
+		},
+		"codePlayback": {
+			"description": "Sketch tools > code playback tool",
+			"en": "Code Playback",
+			"es": "Reproducción del código",
+			"ja": "コード再生",
+			"pt": "Reprodução do código",
+			"tr": "Kod Oynatma"
+		},
 		"mode": {
 			"description": "Code Options > Sketch",
 			"en": "Mode",
@@ -705,27 +721,31 @@ export const languageLibraryDefault = {
 		},
 		"projInstructions": {
 			"description": "Projection: getting-started instructions shown in the controls panel",
-			"en": "Drag the sketch window onto your projector and make it fullscreen. Align the grid to your surface, then drag the four corners to fit."
+			"en": "Drag the sketch window onto your projector and make it fullscreen. Adjust the grid surface to your surface."
 		},
-		"projTestPattern": {
-			"description": "Projection: calibration test pattern selector label",
-			"en": "Test Pattern"
+		"projTestGrid": {
+			"description": "Projection: calibration grid toggle label",
+			"en": "Test Grid"
 		},
-		"projPatternGrid": {
-			"description": "Projection test pattern option",
-			"en": "Grid"
-		},
-		"projPatternChecker": {
-			"description": "Projection test pattern option",
-			"en": "Checker"
-		},
-		"projPatternOff": {
-			"description": "Projection test pattern option: none",
-			"en": "Hide"
+		"projTestGridDescription": {
+			"description": "Projection: calibration grid toggle description",
+			"en": "Adjust the corners to align the perspective to your projection surface"
 		},
 		"projGridSize": {
 			"description": "Projection: grid cell size slider label (in px)",
 			"en": "Grid Size (px)"
+		},
+		"projTestImage": {
+			"description": "Projection: reference image picker label",
+			"en": "Test Photo"
+		},
+		"projTestImageDescription": {
+			"description": "Projection: reference image picker description",
+			"en": "Display a test photo of the surface to align against"
+		},
+		"projChooseImage": {
+			"description": "Projection: empty-state action to pick a local reference image",
+			"en": "Select File"
 		},
 		"projHideCursor": {
 			"description": "Projection: hide cursor toggle",
@@ -736,8 +756,24 @@ export const languageLibraryDefault = {
 			"en": "Blackout"
 		},
 		"projBlackoutDescription": {
-			"description": "Projection: blackout toggle description",
-			"en": "Instantly hide the projected output (black) without stopping the sketch"
+			"description": "Projection: blackout selector description",
+			"en": "Show full black or white screen for calibration"
+		},
+		"projBlackoutNone": {
+			"description": "Projection blackout option: off",
+			"en": "None"
+		},
+		"projBlackoutBlack": {
+			"description": "Projection blackout option: black",
+			"en": "Black"
+		},
+		"projBlackoutWhite": {
+			"description": "Projection blackout option: white",
+			"en": "White"
+		},
+		"projClose": {
+			"description": "Projection: collapse/close the controls panel",
+			"en": "Close"
 		},
 		"projReset": {
 			"description": "Projection: reset calibration",
@@ -1415,6 +1451,14 @@ export const languageLibraryDefault = {
 			"pt": "Enviar Imagem",
 			"tr": "Resim Yükle"
 		},
+		'uploadImageFormats': {
+			"description": "in sketch screenshot modal, accepted file types for a custom thumbnail",
+			"en": "JPG or PNG",
+			"es": "JPG o PNG",
+			"ja": "JPGまたはPNG",
+			"pt": "JPG ou PNG",
+			"tr": "JPG veya PNG"
+		},
 		'requiresMembership': {
 			"description": "in sketch screenshot modal, follows 'Join Plus+ ...' link",
 			"en": "to record video",
@@ -1422,6 +1466,14 @@ export const languageLibraryDefault = {
 			"ja": "ビデオを録画するには",
 			"pt": "para gravar vídeo",
 			"tr": "video kaydetmek için"
+		},
+		'requiresMembership_uploadImage': {
+			"description": "in sketch screenshot modal, follows 'Join Plus+ ...' link",
+			"en": "to upload image",
+			"es": "para subir imagen",
+			"ja": "画像をアップロードするには",
+			"pt": "para enviar imagem",
+			"tr": "resim yüklemek için"
 		},
 		"findReplace_find": {
 			"description": "in search panel; press Cmd+f (Ctrl+f in PC) to open in code editor",
