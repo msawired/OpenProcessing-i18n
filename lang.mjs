@@ -419,13 +419,29 @@ export const languageLibraryDefault = {
 			"pt": "Modo",
 			"tr": "Mod"
 		},
-		"mode-HTMLCSS": {
-			"description": "Shows when user selects pjs mode",
-			"en": "Write HTML, CSS, and JS as you wish.",
-			"es": "Escribe HTML, CSS y JS como desees.",
-			"ja": "HTML CSS JS モード",
-			"pt": "Escreva HTML, CSS e JS como desejar.",
-			"tr": "HTML, CSS, ve JS yaz"
+		"sketchMode": {
+			"description": "Code Options > Sketch",
+			"en": "Sketch Mode",
+			"es": "Boceto Modo",
+			"ja": "スケッチ モード",
+			"pt": "Esboço Modo",
+			"tr": "Çizim Modu"
+		},
+		"mode-p5js": {
+			"description": "Shows when user selects p5js mode",
+			"en": "Creative Coding Toolkit for Arts and Education",
+			"es": "Herramientas de programación creativa para el arte y la educación",
+			"ja": "アートと教育のためのクリエイティブコーディングツールキット",
+			"pt": "Kit de programação criativa para arte e educação",
+			"tr": "Sanat ve Eğitim için Yaratıcı Kodlama Kütüphanesi"
+		},
+		"mode-html": {
+			"description": "Shows when user selects HTML mode",
+			"en": "Full Control for Creative Freedom",
+			"es": "Control total para la libertad creativa",
+			"ja": "創作の自由のためのフルコントロール",
+			"pt": "Controle total para liberdade criativa",
+			"tr": "Yaratıcı Özgürlük için Tam Kontrol"
 		},
 		"mode-pjs": {
 			"description": "Shows when user selects pjs mode",
@@ -589,8 +605,8 @@ export const languageLibraryDefault = {
 		},
 		"showcaseSketchDescription": {
 			"description": "Code Options > sketch",
-			"en": "Centers sketch and matches the background color.",
-			"es": "Centrar el boceto y combinar el color de fondo.",
+			"en": "Centers sketch and matches background color.",
+			"es": "Centrar el boceto y combinar color de fondo.",
 			"ja": "スケッチを中央に配置して背景色をつける",
 			"pt": "Centralizar esboço e corresponder a cor de fundo.",
 			"tr": "Çizimi ortalar ve arka planı aynı renge boyar."
@@ -605,11 +621,11 @@ export const languageLibraryDefault = {
 		},
 		"loopProtectDescription": {
 			"description": "Code Options > sketch",
-			"en": "Prevents infinite loops that may freeze the sketch.",
-			"es": "Previene bucles infinitos que pueden congelar tu boceto.",
-			"ja": "スケッチのフリーズを引き起こす無限ループを防止する",
-			"pt": "Previne lanços infinitos que podem congelar seu esboço.",
-			"tr": "Çizimini dondurabilecek döngüleri yakalar."
+			"en": "Prevents infinite loops.",
+			"es": "Previene bucles infinitos.",
+			"ja": "無限ループを防止する",
+			"pt": "Previne laços infinitos.",
+			"tr": "Sonsuz döngüleri engeller."
 		},
 		"controls": {
 			"description": "Code Options > sketch",
@@ -637,11 +653,19 @@ export const languageLibraryDefault = {
 		},
 		"addCustomLibrary": {
 			"description": "Code Options > sketch > libraries",
-			"en": "Add Custom Library",
-			"es": "Añadir Biblioteca Personalizada",
-			"ja": "カスタムライブラリを追加する",
-			"pt": "Adicionar Biblioteca Personalizada",
-			"tr": "Özel Kütüphane Ekle"
+			"en": "Add",
+			"es": "Añadir",
+			"ja": "追加",
+			"pt": "Adicionar",
+			"tr": "Ekle"
+		},
+		"exploreLibraries": {
+			"description": "Code Options > sketch > libraries",
+			"en": "Explore More Libraries",
+			"es": "Explorar Más Bibliotecas",
+			"ja": "より多くのライブラリを探索",
+			"pt": "Explorar Mais Bibliotecas",
+			"tr": "Kütüphaneleri Keşfet"
 		},
 		"pasteURL": {
 			"description": "text input placeholder when adding a custom library",
