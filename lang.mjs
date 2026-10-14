@@ -731,6 +731,42 @@ export const languageLibraryDefault = {
 			"description": "Layout dropdown option: side-by-side code and preview",
 			"en": "Split"
 		},
+		"codeView": {
+			"description": "Layout menu: how the code is shown",
+			"en": "Code View"
+		},
+		"codeViewClassic": {
+			"description": "Code View option: code in tabs",
+			"en": "Classic"
+		},
+		"codeViewSpace": {
+			"description": "Code View option: tabs as connected blocks on a canvas",
+			"en": "Space"
+		},
+		"codeSpace": {
+			"description": "sketch settings toggle",
+			"en": "Code Space"
+		},
+		"codeSpaceDescription": {
+			"description": "sketch settings toggle description",
+			"en": "Opens this sketch's code as connected blocks on a canvas"
+		},
+		"codeSpaceTidy": {
+			"description": "Code Space toolbar: re-arranges the blocks",
+			"en": "Tidy"
+		},
+		"codeSpaceTutorial": {
+			"description": "Code Space: the tutorial text block shown on the canvas (markdown)",
+			"en": "## Code Space\n[Beta] A new node-based view to code and explore.\n\n- Click on nodes to code\n- Double-click to create new node\n- Nodes are automatically connected"
+		},
+		"rename": {
+			"description": "Code Space block menu: rename the tab",
+			"en": "Rename"
+		},
+		"codeSpaceFit": {
+			"description": "Code Space toolbar: zooms to show all blocks",
+			"en": "Fit"
+		},
 		"layout_popup": {
 			"description": "Layout dropdown option: preview in a separate window",
 			"en": "Popup Window"
