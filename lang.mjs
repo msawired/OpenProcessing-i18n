@@ -755,9 +755,9 @@ export const languageLibraryDefault = {
 			"description": "Code Space toolbar: re-arranges the blocks",
 			"en": "Tidy"
 		},
-		"codeSpaceTutorial": {
-			"description": "Code Space: the tutorial text block shown on the canvas (markdown)",
-			"en": "## Code Space\n[Beta] A new node-based view to code and explore.\n\n- Click on nodes to code\n- Double-click to create new node\n- Nodes are automatically connected"
+		"codeSpaceDefaultTextNode": {
+			"description": "Code Space: the default text node on the canvas, introducing the view (markdown)",
+			"en": "# Code Space\n[Beta] A new node-based view to code and explore.\n\n- Click on nodes to code\n- Double-click to create new node\n- Nodes are automatically connected"
 		},
 		"rename": {
 			"description": "Code Space block menu: rename the tab",
