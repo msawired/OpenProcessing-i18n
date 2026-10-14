@@ -731,32 +731,32 @@ export const languageLibraryDefault = {
 			"description": "Layout dropdown option: side-by-side code and preview",
 			"en": "Split"
 		},
-		"codeViewClassic": {
+		"codeView": {
 			"description": "Code View option: code in tabs",
-			"en": "Classic"
+			"en": "Code View"
 		},
-		"codeSpace": {
+		"nodeView": {
 			"description": "sketch settings toggle",
-			"en": "Code Space"
+			"en": "Node View"
 		},
-		"codeSpaceDescription": {
+		"nodeViewDescription": {
 			"description": "sketch settings toggle description",
 			"en": "Opens this sketch's code as connected blocks on a canvas"
 		},
-		"codeSpaceTidy": {
-			"description": "Code Space toolbar: re-arranges the blocks",
+		"nodeViewTidy": {
+			"description": "Node View toolbar: re-arranges the blocks",
 			"en": "Tidy"
 		},
-		"codeSpaceDefaultTextNode": {
-			"description": "Code Space: the default text node on the canvas, introducing the view (markdown)",
-			"en": "# Code Space\n[Beta] A new node-based view to code and explore.\n\n- Click on nodes to code\n- Double-click to create new node\n- Nodes are automatically connected"
+		"nodeViewDefaultTextNode": {
+			"description": "Node View: the default text node on the canvas, introducing the view (markdown)",
+			"en": "# Node View\n[Beta] A new node-based view to code and explore.\n\n- Click on nodes to code\n- Double-click to create new node\n- Nodes are automatically connected"
 		},
 		"rename": {
-			"description": "Code Space block menu: rename the tab",
+			"description": "Node View block menu: rename the tab",
 			"en": "Rename"
 		},
-		"codeSpaceFit": {
-			"description": "Code Space toolbar: zooms to show all blocks",
+		"nodeViewFit": {
+			"description": "Node View toolbar: zooms to show all blocks",
 			"en": "Fit"
 		},
 		"layout_popup": {
