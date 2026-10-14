@@ -731,17 +731,9 @@ export const languageLibraryDefault = {
 			"description": "Layout dropdown option: side-by-side code and preview",
 			"en": "Split"
 		},
-		"codeView": {
-			"description": "Layout menu: how the code is shown",
-			"en": "Code View"
-		},
 		"codeViewClassic": {
 			"description": "Code View option: code in tabs",
 			"en": "Classic"
-		},
-		"codeViewSpace": {
-			"description": "Code View option: tabs as connected blocks on a canvas",
-			"en": "Space"
 		},
 		"codeSpace": {
 			"description": "sketch settings toggle",
