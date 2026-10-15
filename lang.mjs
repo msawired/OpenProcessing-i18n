@@ -744,11 +744,11 @@ export const languageLibraryDefault = {
 			"en": "Opens this sketch's code as connected blocks on a canvas"
 		},
 		"nodeViewTidy": {
-			"description": "Node View toolbar: re-arranges the blocks",
+			"description": "Node View toolbar: snaps the nodes to a grid and separates overlapping ones",
 			"en": "Tidy"
 		},
-		"nodeViewDefaultTextNode": {
-			"description": "Node View: the default text node on the canvas, introducing the view (markdown)",
+		"nodeViewTextNodeIntro": {
+			"description": "Node View: the intro text node on the canvas, introducing the view (markdown)",
 			"en": "# Node View\n[Beta] A new node-based view to code and explore.\n\n- Click on nodes to code\n- Double-click to create new node\n- Nodes are automatically connected"
 		},
 		"rename": {
