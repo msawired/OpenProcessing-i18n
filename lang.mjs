@@ -847,6 +847,18 @@ export const languageLibraryDefault = {
 			"pt": "Mais suave para os olhos",
 			"tr": "Okumayı kolaylaştırır"
 		},
+		"defaultCodeView": {
+			"description": "code settings > editor: which code view sketches open in",
+			"en": "Default Code View"
+		},
+		"defaultCodeViewDescription": {
+			"description": "code settings > editor: Default Code View description",
+			"en": "Sets your default view for all sketches"
+		},
+		"node": {
+			"description": "code settings > editor > Default Code View option: Node View",
+			"en": "Node"
+		},
 		"console": {
 			"description": "code settings > editor",
 			"en": "Console",
