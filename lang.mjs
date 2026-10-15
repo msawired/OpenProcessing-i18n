@@ -849,15 +849,27 @@ export const languageLibraryDefault = {
 		},
 		"defaultCodeView": {
 			"description": "code settings > editor: which code view sketches open in",
-			"en": "Default Code View"
+			"en": "Code View",
+			"es": "Vista de código",
+			"ja": "コード表示",
+			"pt": "Visualização de código",
+			"tr": "Kod Görünümü"
 		},
 		"defaultCodeViewDescription": {
 			"description": "code settings > editor: Default Code View description",
-			"en": "Sets your default view for all sketches"
+			"en": "Sets the default for all sketches",
+			"es": "Define el valor predeterminado para todos los bocetos",
+			"ja": "すべてのスケッチのデフォルトを設定します",
+			"pt": "Define o padrão para todos os esboços",
+			"tr": "Tüm çizimler için varsayılanı belirler"
 		},
 		"node": {
 			"description": "code settings > editor > Default Code View option: Node View",
-			"en": "Node"
+			"en": "Node",
+			"es": "Nodos",
+			"ja": "ノード",
+			"pt": "Nós",
+			"tr": "Düğüm"
 		},
 		"console": {
 			"description": "code settings > editor",
