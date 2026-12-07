@@ -427,6 +427,14 @@ export const languageLibraryDefault = {
 			"pt": "Esboço Modo",
 			"tr": "Çizim Modu"
 		},
+		"engine": {
+			"description": "Sketch tools > Libraries > field label for the sketch mode (p5.js, Processing.js, HTML/CSS/JS…)",
+			"en": "Sketch Engine",
+			"es": "Motor del Boceto",
+			"ja": "スケッチエンジン",
+			"pt": "Motor do Esboço",
+			"tr": "Çizim Motoru"
+		},
 		"mode-p5js": {
 			"description": "Shows when user selects p5js mode",
 			"en": "Creative Coding Toolkit for Arts and Education",
@@ -594,6 +602,38 @@ export const languageLibraryDefault = {
 			"ja": "ライブで一緒にコーディングするには <a data-umami-event='plusPromo-liveCollaboration' href='/membership'>Plus+</a> に参加してください。",
 			"pt": "Junte-se ao <a data-umami-event='plusPromo-liveCollaboration' href='/membership'>Plus+</a> para programar ao vivo juntos.",
 			"tr": "Canlı kodlama için <a data-umami-event='plusPromo-liveCollaboration' href='/membership'>Plus+</a>'a katılın."
+		},
+		"sketchSettings": {
+			"description": "code settings > title",
+			"en": "Sketch Settings",
+			"es": "Configuración del Boceto",
+			"ja": "スケッチ設定",
+			"pt": "Configurações do Esboço",
+			"tr": "Çizim Ayarları"
+		},
+		"sketchSettingsDescription": {
+			"description": "code settings > title description",
+			"en": "Specific to this sketch",
+			"es": "Específica de este boceto",
+			"ja": "このスケッチのみに適用",
+			"pt": "Específicas deste esboço",
+			"tr": "Bu çizime özel"
+		},
+		"editorSettings": {
+			"description": "code settings > title",
+			"en": "Editor Settings",
+			"es": "Configuración del Editor",
+			"ja": "エディター設定",
+			"pt": "Configurações do Editor",
+			"tr": "Editör Ayarları"
+		},
+		"editorSettingsDescription": {
+			"description": "code settings > title description",
+			"en": "Global settings",
+			"es": "Configuración global",
+			"ja": "全体の設定",
+			"pt": "Configurações globais",
+			"tr": "Genel ayarlar"
 		},
 		"showcaseSketch": {
 			"description": "Code Options > sketch",
